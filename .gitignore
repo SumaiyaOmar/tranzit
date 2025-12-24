@@ -1,0 +1,60 @@
+####################
+# ENV / SECRETS
+####################
+.env
+flask/.env
+.env.*
+
+####################
+# PYTHON (FlASK)
+####################
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env/
+.pytest_cache/
+instance/
+
+####################
+# FLUTTER / DART
+####################
+flutter/.dart_tool/
+flutter/build/
+flutter/.flutter-plugins
+flutter/.flutter-plugins-dependencies
+
+####################
+# ANDROID
+####################
+flutter/android/.gradle/
+flutter/android/build/
+flutter/android/local.properties
+
+####################
+# IOS / MACOS
+####################
+flutter/ios/Flutter/ephemeral/
+flutter/ios/Runner.xcworkspace/
+flutter/macos/Flutter/ephemeral/
+
+####################
+# WINDOWS / LINUX
+####################
+flutter/windows/flutter/ephemeral/
+flutter/linux/flutter/ephemeral/
+
+####################
+# IDE / OS
+####################
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+####################
+# LOGS
+####################
+*.log
